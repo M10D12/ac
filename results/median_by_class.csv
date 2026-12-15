@@ -1,0 +1,10 @@
+,Low,Moderate,High
+age,43.0,48.0,50.0
+bmi,21.8,23.8,24.8
+hours_sleep_per_night,7.0,7.0,7.0
+stress_level,6.0,6.0,6.0
+fasting_blood_sugar,150.0,182.0,220.0
+hba1c_level,6.5,7.2,8.0
+blood_pressure_systolic,140.0,140.0,144.0
+blood_pressure_diastolic,84.0,90.0,90.0
+waist_circumference_cm,97.2,102.0,104.5
